@@ -42,6 +42,9 @@ ref = "fal_demos/image/sana.py::Sana"
 [tool.fal.apps.kokoro]
 ref = "fal_demos/tts/kokoro.py::Kokoro"
 
+[tool.fal.apps.caption]
+ref = "fal_demos/image/caption.py::CaptionApp"
+
 [tool.fal.apps.diffrhythm]
 ref = "fal_demos/audio/diffrhythm.py::DiffRhythm"
 
