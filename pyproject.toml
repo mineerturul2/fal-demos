@@ -94,6 +94,9 @@ max_concurrency = 2
 keep_alive = 300
 
 # LLM examples
+[tool.fal.apps.chat]
+ref = "fal_demos/llm/chat.py::ChatApp"
+
 [tool.fal.apps.vllm]
 machine_type = "GPU-H100"
 exposed_port = 8000
