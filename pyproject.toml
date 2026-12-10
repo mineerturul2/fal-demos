@@ -97,6 +97,9 @@ keep_alive = 300
 [tool.fal.apps.chat]
 ref = "fal_demos/llm/chat.py::ChatApp"
 
+[tool.fal.apps.streaming-chat]
+ref = "fal_demos/llm/streaming_chat.py::StreamingChatApp"
+
 [tool.fal.apps.vllm]
 machine_type = "GPU-H100"
 exposed_port = 8000
